@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "slug": "example",
+    "title": "Example",
+    "desc": "Example post",
+    "path": "/cms/example.md"
+  },
+  {
+    "id": 2,
+    "slug": "lorem-ipsum",
+    "title": "Lorem ipsum",
+    "desc": "Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus.",
+    "path": "/cms/lorem.md"
+  }
+]
