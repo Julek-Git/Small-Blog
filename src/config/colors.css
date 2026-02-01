@@ -1,0 +1,11 @@
+.bg {
+  @apply bg-gray-400;
+}
+
+.link {
+  @apply text-gray-800 border-gray-800 hover:text-gray-950 hover:border-gray-950;
+}
+
+.text {
+  @apply text-gray-800;
+}

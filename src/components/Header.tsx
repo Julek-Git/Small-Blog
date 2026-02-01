@@ -1,19 +1,20 @@
 import {Link} from "react-router";
+import config from "../config/config.ts"
 
 const routes = [
   {
     path: "/",
-    text: "Home"
+    text: config.mainPageName
   },
 ];
 
 const Header = () => {
   return (
-    <header className={"h-20 bg-gray-400 content-center"}>
+    <header className={"h-20 bg content-center"}>
       <nav className={"mx-10"}>
         { routes.map((route, id) =>
           <Link
-            className={"text-3xl text-gray-800 border-y-2 border-gray-800 hover:text-gray-950 hover:border-gray-950"}
+            className={"text-3xl border-y-2 link"}
             to={route.path}
             key={id}
           >
