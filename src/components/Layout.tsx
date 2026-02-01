@@ -4,9 +4,9 @@ import Footer from "./Footer.tsx";
 
 const Layout = () => {
   return (
-    <div className={"min-h-screen flex flex-col"}>
+    <div className={"min-h-screen flex flex-col gap-10"}>
       <Header />
-      <div className={"flex-grow my-10 mx-50"}>
+      <div className={"flex-grow mx-[15%]"}>
         <Outlet />
       </div>
       <Footer />
